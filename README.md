@@ -19,6 +19,8 @@ Community skills for Microsoft 365 Copilot [Cowork](https://learn.microsoft.com/
 | --- | --- | --- |
 | [WhatsApp Utility templates](skills/whatsapp-utility-template/SKILL.md) | Checks, fixes and drafts WhatsApp Business templates so Meta is likely to classify them as Utility (service messages) rather than Marketing. Works in Hebrew and English. | [whatsapp-utility-template.zip](https://github.com/alexander-you/microsoft-cowork-skills/raw/main/dist/whatsapp-utility-template.zip) |
 
+The download links always get the latest version. Numbered versions, each with its SHA-256 checksum, are on the [Releases page](https://github.com/alexander-you/microsoft-cowork-skills/releases).
+
 ## WhatsApp Utility templates
 
 ### What it does
@@ -140,6 +142,8 @@ WhatsApp and Meta are trademarks of Meta Platforms, Inc. Microsoft, Microsoft 36
 ## תבניות Utility לוואטסאפ
 
 **הורדה:** [whatsapp-utility-template.zip](https://github.com/alexander-you/microsoft-cowork-skills/raw/main/dist/whatsapp-utility-template.zip)
+
+הקישור מוריד תמיד את הגרסה האחרונה. גרסאות ממוספרות, כל אחת עם סכום ביקורת SHA-256, נמצאות [בדף ה-Releases](https://github.com/alexander-you/microsoft-cowork-skills/releases).
 
 ### מה הסקיל עושה
 
